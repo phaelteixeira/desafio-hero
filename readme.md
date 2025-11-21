@@ -30,7 +30,7 @@ Além disso, implementar um **método** chamado `atacar`, que deve:
 
 ## 🧪 Saída Esperada
 
-Ao final do programa, deve ser exibida uma mensagem conforme o tipo do herói:
+Ao final do programa, deve ser exibida uma mensagem conforme o tipo do herói
 
 ## 🛠️ Tecnologias e Técnicas Utilizadas
 
